@@ -1,0 +1,8 @@
+{
+  "name": "Remix: StudyBoost",
+  "description": "مساعد الطالب الذكي لتنظيم الوقت، تلخيص الدروس، مؤقت Pomodoro، وتتبع التقدم الدراسي والواجبات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
